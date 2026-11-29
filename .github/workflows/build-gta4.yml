@@ -29,6 +29,12 @@ jobs:
           path: source
           persist-credentials: false
 
+      - name: Record source revision
+        working-directory: source
+        run: |
+          echo "Source commit: $(git rev-parse HEAD)"
+          grep -E 'versionCode|versionName' app/build.gradle
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:

@@ -1,5 +1,5 @@
 name: GTA IV Android Builder
-run-name: GTA IV Android Builder 0.9.37 import registry + RPF3 decoder (${{ github.run_number }})
+run-name: GTA IV Android Builder 0.9.37 final source sync · registry + RPF3 tests (${{ github.run_number }})
 
 on:
   workflow_dispatch:
@@ -35,7 +35,7 @@ jobs:
         run: |
           echo "Source commit: $(git rev-parse HEAD)"
           echo "Build target: GTA IV Android 0.9.37 · canonical import registry, resolver tests, trace opcode coverage, RPF3 TOC decoder"
-          grep -R "Runtime Import Registry v0.1\|RPF3 Entry Decoder v0.1\|Trace-Derived Opcode Coverage v0.1" app/src/main/java
+          grep -R "Runtime Import Registry v0.1\|RPF3 Entry Decoder v0.1\|Trace-Derived Opcode Coverage v0.1\|selfTestReport" app/src/main/java
           grep -E 'versionCode|versionName' app/build.gradle
 
       - name: Set up JDK 17

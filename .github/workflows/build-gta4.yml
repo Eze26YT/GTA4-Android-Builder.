@@ -1,5 +1,5 @@
 name: GTA IV Android Builder
-run-name: GTA IV Android Builder 0.9.36 XAM handlers (${{ github.run_number }})
+run-name: GTA IV Android Builder 0.9.36 XAM handlers v0.2 (${{ github.run_number }})
 
 on:
   workflow_dispatch:
@@ -35,6 +35,7 @@ jobs:
         run: |
           echo "Source commit: $(git rev-parse HEAD)"
           echo "Build target: GTA IV Android 0.9.36 with observed XAM exports 971/973/977"
+          grep -R "Export Coverage Map v0.2\|Import Handler Expansion v0.2" app/src/main/java
           grep -E 'versionCode|versionName' app/build.gradle
 
       - name: Set up JDK 17

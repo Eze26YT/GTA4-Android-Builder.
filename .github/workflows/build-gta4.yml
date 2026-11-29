@@ -1,5 +1,5 @@
 name: GTA IV Android Builder
-run-name: GTA IV Android Builder 0.9.37 final source sync · registry + RPF3 tests (${{ github.run_number }})
+run-name: GTA IV Android Builder 0.9.38 · resolver + canonical trace + Xenon dispatch audit + RPF3 layout (${{ github.run_number }})
 
 on:
   workflow_dispatch:
@@ -34,8 +34,8 @@ jobs:
         working-directory: source
         run: |
           echo "Source commit: $(git rev-parse HEAD)"
-          echo "Build target: GTA IV Android 0.9.37 · canonical import registry, resolver tests, trace opcode coverage, RPF3 TOC decoder"
-          grep -R "Runtime Import Registry v0.1\|RPF3 Entry Decoder v0.1\|Trace-Derived Opcode Coverage v0.1\|selfTestReport" app/src/main/java
+          echo "Build target: GTA IV Android 0.9.38 · 9 resolver tests, single-source CPU trace, native opcode dispatch audit, RPF3 entry layout checks"
+          grep -R "Runtime Import Registry v0.2\|RPF3 Entry Decoder v0.2\|Trace-to-Native Dispatch Audit v0.2\|selfTestReport" app/src/main/java
           grep -E 'versionCode|versionName' app/build.gradle
 
       - name: Set up JDK 17
@@ -78,7 +78,7 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: EZE-GTA4-Android-0.9.37-debug
+          name: EZE-GTA4-Android-0.9.38-debug
           path: source/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 2

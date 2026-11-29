@@ -34,6 +34,7 @@ jobs:
         working-directory: source
         run: |
           echo "Source commit: $(git rev-parse HEAD)"
+          echo "Build target: GTA IV Android 0.9.36"
           grep -E 'versionCode|versionName' app/build.gradle
 
       - name: Set up JDK 17

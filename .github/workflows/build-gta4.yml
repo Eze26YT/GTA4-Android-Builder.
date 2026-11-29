@@ -2,6 +2,11 @@ name: GTA IV Android Builder
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/build-gta4.yml'
 
 permissions:
   contents: read

@@ -20,7 +20,7 @@ jobs:
         with:
           repository: Eze26YT/EZE-GTA4-Android
           ref: main
-          token: ${{ secrets.GTA4_SOURCE_READ_TOKEN }}
+          token: ${{ secrets.GTA4_SOURCE_READ_TOKEN2 }}
           path: source
           persist-credentials: false
 

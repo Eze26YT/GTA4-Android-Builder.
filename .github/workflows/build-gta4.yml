@@ -1,5 +1,5 @@
 name: GTA IV Android Builder
-run-name: GTA IV Android Builder 0.9.38 integration repair · resolver + trace + Xenon dispatch + RPF3 + XAM research (${{ github.run_number }})
+run-name: GTA IV Android Builder 0.9.38 frozen source · nine resolver tests + canonical trace + PPC XO audit + RPF3 + XAM evidence (${{ github.run_number }})
 
 on:
   workflow_dispatch:

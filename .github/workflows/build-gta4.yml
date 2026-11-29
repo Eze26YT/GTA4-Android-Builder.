@@ -35,7 +35,13 @@ jobs:
         run: |
           echo "Source commit: $(git rev-parse HEAD)"
           echo "Build target: GTA IV Android 0.9.38 · 9 resolver tests, single-source CPU trace, native opcode dispatch audit, RPF3 entry layout checks"
-          grep -R "Runtime Import Registry v0.3\|RPF3 Entry Decoder v0.2\|Trace-to-Native Dispatch Audit v0.2\|Import Handler Expansion v0.5\|EzeImportEvidenceClassifierV01.kt\|EzeKernelImportCoverageV01.kt\|selfTestReport" app/src/main/java
+          grep -R "EZE Runtime Import Registry v0.3" app/src/main/java
+          grep -R "EZE RPF3 Entry Decoder v0.2" app/src/main/java
+          grep -R "EZE Xenon Trace-to-Native Dispatch Audit v0.2" app/src/main/java
+          grep -R "EZE Xenon Import Handler Expansion v0.5" app/src/main/java
+          grep -R "EZE Import Evidence Classifier v0.2" app/src/main/java
+          grep -R "EZE Kernel/XAM Export Coverage Map v0.3" app/src/main/java
+          grep -R "selfTestReport" app/src/main/java
           grep -E 'versionCode|versionName' app/build.gradle
 
       - name: Set up JDK 17

@@ -1,4 +1,5 @@
 name: GTA IV Android Builder
+run-name: GTA IV Android Builder 0.9.36 (${{ github.run_number }})
 
 on:
   workflow_dispatch:
